@@ -152,7 +152,9 @@
     - `Docker-compose`
     - `Overmind`
 
-    If everything is set correctly, go back to your shopify account and in `Test your app` section, Select your app and test it.
+## Step 7: Test your app.
+
+   If everything is set correctly, go back to your shopify account and in `Test your app` section, Select your app and test it.
  
 ![shopify](https://user-images.githubusercontent.com/65003179/163725596-53609e88-5ab9-49bf-83c4-d0e17923f906.PNG)
 
