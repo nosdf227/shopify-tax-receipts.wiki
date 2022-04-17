@@ -128,17 +128,39 @@
 
   Restart your terminal session
 
-  Now you can run it from anywhere by just running
+  Now you can open a new termanl and run run the following command:
 
   `$ OVERMIND_PROCESSES=web,worker PORT=5000 overmind start`
 
    More information: [Click here](https://unix.stackexchange.com/questions/599510/how-to-install-overmind-in-ubuntu) 
 
 
-
 - **Docker and Docker-compose**
 
-  `$ sudo apt-get install libpq-dev`
+   visit this link: [installing docker](https://docs.docker.com/compose/install/)
+
+   Once docker-compose installed, lunch it by running this command in a new project terminal
+
+   `$ docker-compose up` 
+
+   `$ bundle exec rake db:schema:load` : this command will load the db. 
+
+- **Recap**
+
+    At this step, you supposed to have 3 terminals running:
+    - `ngrok`
+    - `Docker-compose`
+    - `Overmind`
+
+    If everything is set correctly, go back to your shopify account and in `Test your app` section, Select your app and test it.
+ 
+![shopify](https://user-images.githubusercontent.com/65003179/163725596-53609e88-5ab9-49bf-83c4-d0e17923f906.PNG)
+
+   Here we go!!
+
+![image](https://user-images.githubusercontent.com/65003179/163725690-eb48c470-7f67-48d8-b82e-89d9fd0f41a8.png)
+
+
 
 
 
